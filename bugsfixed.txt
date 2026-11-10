@@ -1,7 +1,35 @@
 This temporary file is a partial list of bugs that were fixed during Absurd Area development that may have not been reproduced in the original HamSandwich fork.
 They will be collected here, to be officially submitted to HamSandwich after a code review to see if it wasn't already fixed.
 
-- Potions gallery goal: only triggers when a potion is picked up, not purchased or retrieved from mimic
-- ice skates dupe
-- puppet pals HP is wrong on madcap
-- slide plus monsters plus walls, you get stuck
+- Potions gallery goal: only triggers when a potion is picked up, not purchased or retrieved from mimic   - LL2
+- ice skates dupe                                                                                         - no LL2 (unimportant)
+- puppet pals HP is wrong on madcap                                                                       - no LL2 (var hack)
+- zero duration                                                                                           - LL2
+- breaking lenses doesn't update stats                                                                    - LL2
+- can cancel onion choice                                                                                 - no LL2 (proposed)
+- lastkey not cleared in shops and achievements                                                           - no LL2 (proposed)
+- can set ESC to a key                                                                                    - LL2
+- options key thing in different place                                                                    - no LL2 (unneeded)
+- can't assign gamepad start to gamepad button                                                            - no LL2 (maybe propose)
+- gamepad start to pause (needs code to freeze it)                                                        - no LL2 (maybe propose)
+- jumpspam oldKeys, controlkeydown, controlkeyup                                                          - check both! no LL2, double check aa
+- commentary when you win first time, should be upon loading woody                                        - no LL2 (proposed)
+- slide plus monsters plus walls, you get stuck                                                           - no LL2 (maybe submit)
+- remove stolen goods when madcapping                                                                     - no LL2 (proposed)
+- broken hp bars for madcap mind control                                                                  - no LL2 (proposed)
+- ghosts walk over cliffs/sky and water/lava                                                              - no LL2 (maybe???)
+- clockbot tin can healing no madcap crystals                                                             - no LL2 (proposed)
+- Major Fixbug untagged                                                                                   - no LL2 (proposed) (BROKEN)
+- Item 256 overflow in hand and mimic (super rare and pointless)                                          - no LL2 (proposed anyway lol)
+- sharpening after quest doesn't recalc stats                                                             - no LL2 (proposed)
+- magicsmithing undercharges for elites                                                                   - no LL2 (proposed)
+- help text not resetting when canceling out of submenu                                                   - no LL2 (proposed)
+- restoration cures drain and gale                                                                        - no LL2 (proposed)
+- flames and drowning doesn't do madcap damage when plague is active                                      - no LL2 (proposed)
+- chain off other broken                                                                                  - LL2
+- special shoot trigger on trig coords                                                                    - no LL2 (proposed)
+- gorka crash                                                                                             - LL2
+- 100 crystal point crash                                                                                 - LL2
+- shove bird                                                                                              - no LL2 (proposed)
+- skill point overflow                                                                                    - no LL2 (proposed)
+- madcap talent xp bonus for elec, spookiness                                                             - no LL2, do we need to?
