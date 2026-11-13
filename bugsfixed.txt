@@ -14,7 +14,8 @@ They will be collected here, to be officially submitted to HamSandwich after a c
 - gamepad start to pause (needs code to freeze it)                                                        - no LL2 (maybe propose)
 - jumpspam oldKeys, controlkeydown, controlkeyup                                                          - check both! no LL2, double check aa
 - commentary when you win first time, should be upon loading woody                                        - no LL2 (proposed)
-- slide plus monsters plus walls, you get stuck                                                           - no LL2 (maybe submit)
+- getshoved correction                                                                                    - no LL2 (proposed)
+- slide plus monsters plus walls, you get stuck                                                           - no LL2 (proposed)
 - remove stolen goods when madcapping                                                                     - no LL2 (proposed)
 - broken hp bars for madcap mind control                                                                  - no LL2 (proposed)
 - ghosts walk over cliffs/sky and water/lava                                                              - no LL2 (maybe???)
