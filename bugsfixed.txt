@@ -39,4 +39,4 @@ They will be collected here, to be officially submitted to HamSandwich after a c
 TODO
 - merge
 - correct light (strip the extra code, it looks ugly)
-- change map to tab, re-enable m. also document this
+- change map to tab, re-enable m. also document this. allow tab to close map
