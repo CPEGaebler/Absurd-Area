@@ -34,3 +34,9 @@ They will be collected here, to be officially submitted to HamSandwich after a c
 - shove bird                                                                                              - no LL2 (proposed)
 - skill point overflow                                                                                    - no LL2 (proposed)
 - madcap talent xp bonus for elec, spookiness                                                             - no LL2, do we need to?
+- light                                                                                                   - no LL2 (proposed)
+
+TODO
+- merge
+- correct light (strip the extra code, it looks ugly)
+- change map to tab, re-enable m. also document this
