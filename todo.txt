@@ -1,5 +1,6 @@
 TODO
 - merge
+  - bullethittingowner, goldbear ai, size of bullet_t
 - correct light (strip the extra code, it looks ugly)
 - change map to tab, re-enable m. also document this. allow tab to close map
 - use taps solution
