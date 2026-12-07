@@ -3,5 +3,4 @@ TODO
 - merge
   - bullethittingowner (in bullet.cpp for shock)
   - changed: shock monkey, clockbot, jolt cola, shocking amulet, static
-- change gallery images to not be scrambled
 - achievements! :D
