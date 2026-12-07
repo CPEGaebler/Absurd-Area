@@ -2,5 +2,4 @@ TODO
 - merge
   - bullethittingowner (in bullet.cpp for shock), goldbear ai, size of bullet_t in bullet save and load
 - change gallery images to not be scrambled
-- update banner pic
 - achievements! :D
