@@ -1,3 +1,4 @@
 TODO
 - "don't glitch mouse on the walls" fix
 - achievements! :D
+- propose "plague rats don't die if mind controlled" fix
