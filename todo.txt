@@ -1,6 +1,4 @@
 TODO
-- check if i folded in the "don't glitch mouse on the walls" fix
-- merge
-  - bullethittingowner (in bullet.cpp for shock)
-  - changed: shock monkey, clockbot, jolt cola, shocking amulet, static
+- "don't glitch mouse on the walls" fix
 - achievements! :D
+- fix explosivo
