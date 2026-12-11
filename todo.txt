@@ -1,4 +1,3 @@
 TODO
 - "don't glitch mouse on the walls" fix
 - achievements! :D
-- fix explosivo
