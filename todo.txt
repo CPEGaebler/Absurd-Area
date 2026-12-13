@@ -1,4 +1,9 @@
 TODO
 - "don't glitch mouse on the walls" fix
 - achievements! :D
-- propose "plague rats don't die if mind controlled" fix
+- propose "plague rats don't die if mind controlled" fix ExplodePlagueRats
+- propose sneak attack madcap fix
+- CameraOnPlayer null warning when spawning clockbot, goodguy &&
+- same in RandomRespawnMap
+- same in AddHighwayPatrolFoes else if(g)
+- same in AddRumbleGuys2
