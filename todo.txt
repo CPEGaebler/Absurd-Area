@@ -7,3 +7,4 @@ TODO
 - same in RandomRespawnMap
 - same in AddHighwayPatrolFoes else if(g)
 - same in AddRumbleGuys2
+- bullet transformations: new bullet has team me->team instead of owner->team in case owner dies or changes teams
